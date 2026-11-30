@@ -1,0 +1,13 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+build_mynative/
+dist/*.apk
+android/.gradle/
+android/local.properties
+android/key.properties
+*.iml
